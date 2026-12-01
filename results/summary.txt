@@ -1,0 +1,29 @@
+Shaft 1X = 24.67 Hz | BPFO = 88.4 Hz | BPFI = 133.6 Hz
+DAQ: 12800 S/s, 16-bit, 2 s record, df = 0.50 Hz
+
+condition      vRMS mm/s  ISO   kurt  crest     1X     2X  BPFO sc  BPFI sc  diagnosis
+healthy             0.86    A   2.96   4.67   1.09   0.21      1.9      2.2  healthy
+unbalance           5.38    D   1.68   2.15   7.02   0.18      1.8      2.4  unbalance
+misalignment        3.72    C   2.25   2.95   3.09   3.42      2.0      2.5  misalignment
+outer_race          0.52    A  23.43   6.77   0.62   0.07     92.1     25.3  outer_race
+inner_race          1.04    A  24.58   8.37   1.35   0.05     33.1     96.7  inner_race
+
+Monte-Carlo validation [developed faults]: 40 randomised records per class (speed -3..+2 %, random amplitudes & noise)
+Overall diagnostic accuracy: 100.0 %
+Confusion matrix (rows = true, cols = predicted):
+                 healthy unbalance misalignm outer_rac inner_rac
+healthy               40         0         0         0         0
+unbalance              0        40         0         0         0
+misalignment           0         0        40         0         0
+outer_race             0         0         0        40         0
+inner_race             0         0         0         0        40
+
+Monte-Carlo validation [incipient faults + heavy noise]: 40 randomised records per class (speed -3..+2 %, random amplitudes & noise)
+Overall diagnostic accuracy: 72.5 %
+Confusion matrix (rows = true, cols = predicted):
+                 healthy unbalance misalignm outer_rac inner_rac
+healthy               40         0         0         0         0
+unbalance              1        39         0         0         0
+misalignment          23         0        17         0         0
+outer_race            13         0         0        27         0
+inner_race            18         0         0         0        22

@@ -37,7 +37,7 @@ python vibration_monitor.py
 ```
 Outputs in `results/`: condition dashboard, anti-aliasing demo, confusion matrices and `summary.txt`.
 
-## CV bullet points
+## bullet points
 - Developed a **vibration-based condition monitoring system** in Python. It covers accelerometer signal acquisition, anti-aliasing filtering, FFT, frequency-domain integration to velocity and **ISO 10816-3 severity classification**.
 - Implemented **envelope analysis (Hilbert demodulation)** to detect rolling-element bearing defects at their characteristic frequencies (BPFO/BPFI) computed from bearing geometry.
 - Built a rule-based diagnostic engine for unbalance, misalignment, and outer- and inner-race faults. It reached **100 % accuracy on 200 Monte-Carlo test cases** and 72.5 % on incipient faults under heavy noise, with zero false alarms.
